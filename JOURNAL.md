@@ -1,4 +1,5 @@
 # Mechanical Lock – devlog
+PS: Please ignore the dates as the timeline might be weird. This is because this project was initially meant for Half Life but I did not ship there. I have Timelapses for 85% of my work which i have link instead of the images.
 
 ### 18 November – Work session 1
 
